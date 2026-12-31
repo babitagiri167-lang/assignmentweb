@@ -1,0 +1,70 @@
+h1 {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.menu-container {
+    display: grid;
+    gap: 30px;
+    grid-template-columns : 1fr 1fr 1fr;
+}
+
+section {
+    position: relative;
+    box-sizing: border-box;
+    background-color: rgb(134, 118, 149);
+    border: 1px solid black;
+    padding: 11px;
+}
+
+section h3 {
+    margin: 0;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 6px;
+    text-align: center;
+    border: 1px solid black;
+}
+
+section p {
+    padding: 19px 9px 9px;
+}
+
+.noodles h3 {
+    background-color: rgb(98, 0, 255);
+}
+
+.chowmein h3 {
+    background-color: rgb(30, 199, 140);
+}
+
+.pasta h3 {
+    background-color: green;
+    color: white;
+}
+
+section h3 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .menu-container {
+        grid-template-columns : 1fr 1fr;
+    }
+    .pasta {
+        grid-column : span 2;
+    }
+
+  
+
+}
+
+@media (max-width: 767px) {
+
+    .menu-container {
+        grid-template-columns : 1fr;
+    }
+
+}
